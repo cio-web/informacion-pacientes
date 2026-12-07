@@ -1,28 +1,19 @@
-WEB CIO TANDIL — versión 1.2
+CIO TANDIL - INFORMACIÓN PARA PACIENTES / PRÓSTATA
 
-Esta versión incluye el logo institucional enviado por la usuaria y una paleta basada en el logo:
-- Rojo institucional aproximado: #B80000
-- Amarillo institucional aproximado: #E9B84E
+Esta carpeta contiene una primera versión de prueba de la página de Próstata.
 
-Patologías actuales:
-- Vejiga
-- Próstata
-- Recto
-- Útero
+ARCHIVOS
+- index.html: estructura de la página.
+- style.css: diseño visual y adaptación a celulares.
+- script.js: etapas y contenido de cada etapa.
+- CIO_TANDIL.png: logo institucional.
 
-Corrección aplicada:
-- Vejiga: rasurar de mitad de la pelvis hacia arriba.
-- Próstata: rasurar de base de pene hacia arriba.
-- Recto: rasurar de mitad de la pelvis hacia arriba.
-- Útero: rasurar de mitad de la pelvis hacia arriba.
+PUBLICACIÓN EN GITHUB PAGES
+Para probar esta versión en un repositorio separado, subir los cuatro archivos al directorio raíz del repositorio y configurar Settings > Pages > Deploy from a branch > main > /(root).
 
-PRUEBA LOCAL
-1. Descomprimir el ZIP.
-2. Abrir index.html en Chrome, Edge o Firefox.
+La página presenta tres etapas:
+1. Indicaciones para tomografía.
+2. Turno de simulación o set-up.
+3. Tratamiento diario.
 
-PUBLICACIÓN
-La página es estática y puede publicarse en GitHub Pages, Netlify, Hostinger u otro hosting estático.
-El QR definitivo debe apuntar a la URL pública de la página.
-
-ACTUALIZACIÓN
-Las patologías y sus indicaciones están en script.js. Cuando haya que agregar una nueva patología, se puede editar allí o pedir una nueva versión del paquete.
+El contenido de las etapas se encuentra en script.js.
