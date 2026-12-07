@@ -13,8 +13,8 @@ const stages = [
       "Esta tomografía es diferente a las de diagnóstico, ya que se utiliza para planificar el tratamiento radiante. Cuando nos encontremos en la sala del tomógrafo usted verá otro tipo de camilla con dispositivos “inmovilizadores” iguales a los que posee el centro de radioterapia. Estos dispositivos se utilizan para ubicar al paciente en una posición cómoda que pueda repetirse durante todos los días de tratamiento. Le haremos preguntas sobre las posiciones en las que fijamos los elementos, y confiamos en que nos avisará si algo lo/a incomoda en esta etapa."
     ],
     preparation: [
-      "<strong>VEJIGA LLENA</strong> (orinar hasta 1 hora antes, y media hora antes del estudio tomar medio litro de agua. No volver a orinar antes del estudio).",
-      "<strong>RECTO VACÍO</strong> (defecar en algún momento del día de la tomografía, antes de realizar el estudio). No requiere enema, sólo no acumular más de un día sin evacuar heces.",
+      "<strong>VEJIGA LLENA</strong> orinar hasta 1 hora antes, y media hora antes del estudio tomar medio litro de agua. No volver a orinar antes del estudio.",
+      "<strong>RECTO VACÍO</strong> defecar en algún momento del día de la tomografía, antes de realizar el estudio. (No requiere enema, sólo no acumular más de un día sin evacuar heces)",
       "<strong>RASURADO</strong> de base de pene hacia arriba."
     ],
     closing: ["Le pediremos que repita estas indicaciones en etapas posteriores del tratamiento."]
@@ -30,8 +30,8 @@ const stages = [
       "El turno de simulación suele ser un poco más extenso que los turnos de tratamiento, pero es esencial para el correcto desarrollo del mismo. En esta etapa, puede colaborar con nosotros siguiendo las indicaciones de nuestro equipo, quienes le indicarán cuándo puede descansar o cambiar de posición libremente, y cuándo es necesario mantenerla."
     ],
     preparation: [
-      "<strong>VEJIGA LLENA</strong> (orinar hasta 1 hora antes, y media hora antes del turno tomar medio litro de agua. No volver a orinar antes de la simulación).",
-      "<strong>RECTO VACÍO</strong> (defecar en algún momento del día de simulación, antes de acudir al turno). No requiere enema, sólo no acumular más de un día sin evacuar heces.",
+      "<strong>VEJIGA LLENA</strong> orinar hasta 1 hora antes, y media hora antes del turno tomar medio litro de agua. No volver a orinar antes de la simulación.",
+      "<strong>RECTO VACÍO</strong> defecar en algún momento del día de simulación, antes de acudir al turno. (No requiere enema, sólo no acumular más de un día sin evacuar heces)",
       "<strong>RASURADO</strong> de base de pene hacia arriba."
     ],
     closing: ["Son las mismas indicaciones que fueron solicitadas para la tomografía."]
@@ -44,8 +44,8 @@ const stages = [
       "Como usted realizará tratamiento en la región de la próstata, debe acudir todos los días al turno de tratamiento con:"
     ],
     preparation: [
-      "<strong>VEJIGA LLENA</strong> (orinar hasta 1 hora antes, y media hora antes del turno tomar medio litro de agua. No volver a orinar antes del tratamiento).",
-      "<strong>RECTO VACÍO</strong> (en lo posible, defecar en algún momento del día del tratamiento, antes de acudir al turno). No requiere enema, sólo no acumular más de un día sin evacuar heces."
+      "<strong>VEJIGA LLENA</strong> orinar hasta 1 hora antes, y media hora antes del turno tomar medio litro de agua. No volver a orinar antes del tratamiento.",
+      "<strong>RECTO VACÍO</strong> en lo posible, defecar en algún momento del día del tratamiento, antes de acudir al turno. (No requiere enema, sólo no acumular más de un día sin evacuar heces)"
     ],
     reminderTitle: "Información importante durante el tratamiento",
     reminderIntro: "A modo de recordatorio y para que pueda consultar cuando quiera, a continuación se resume la información brindada por nuestro equipo luego de su turno de simulación:",
