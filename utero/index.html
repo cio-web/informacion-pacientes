@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#B80000">
+  <meta name="description" content="Información para pacientes con tratamiento en la región de útero - CIO Tandil">
+  <title>Útero | Información para pacientes | CIO Tandil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <img class="logo" src="CIO_TANDIL.png" alt="CIO Tandil - Centros Integrados de Oncología">
+    </header>
+
+    <section id="home" class="screen active">
+      <div class="intro">
+        <span class="eyebrow">CENTRO ONCOLÓGICO DE LAS SIERRAS</span>
+        <h1>Información para pacientes</h1>
+        <p>Antes de cada etapa, consulte las indicaciones y la información disponible para acompañar el desarrollo de su tratamiento.</p>
+      </div>
+
+      <div class="region-heading">
+        <span class="eyebrow">REGIÓN DE TRATAMIENTO</span>
+        <h2>Útero</h2>
+        <p>Seleccione la etapa en la que se encuentra:</p>
+      </div>
+      <div id="stage-list" class="stage-list"></div>
+    </section>
+
+    <section id="detail" class="screen" aria-live="polite">
+      <button id="back-button" class="back" type="button">← Volver a las etapas</button>
+      <div id="detail-content"></div>
+    </section>
+
+    <footer>
+      <p>Ante cualquier duda, consulte con el equipo tratante.</p>
+      <p class="footer-brand">CIO Tandil · Centros Integrados de Oncología</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

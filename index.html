@@ -1,45 +1,24 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#B80000">
-  <meta name="description" content="Información para pacientes con tratamiento en la región de próstata - CIO Tandil">
-  <title>Próstata | Información para pacientes | CIO Tandil</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <main class="app">
-    <header class="header">
-      <img class="logo" src="CIO_TANDIL.png" alt="CIO Tandil - Centros Integrados de Oncología">
-    </header>
-
-    <section id="home" class="screen active">
-      <div class="intro">
-        <span class="eyebrow">CENTRO ONCOLÓGICO DE LAS SIERRAS</span>
-        <h1>Información para pacientes</h1>
-        <p>Antes de cada etapa, consulte las indicaciones y la información disponible para acompañar el desarrollo de su tratamiento.</p>
-      </div>
-
-      <div class="region-heading">
-        <span class="eyebrow">REGIÓN DE TRATAMIENTO</span>
-        <h2>Próstata</h2>
-        <p>Seleccione la etapa en la que se encuentra:</p>
-      </div>
-      <div id="stage-list" class="stage-list"></div>
-    </section>
-
-    <section id="detail" class="screen" aria-live="polite">
-      <button id="back-button" class="back" type="button">← Volver a las etapas</button>
-      <div id="detail-content"></div>
-    </section>
-
-    <footer>
-      <p>Ante cualquier duda, consulte con el equipo tratante.</p>
-      <p class="footer-brand">CIO Tandil · Centros Integrados de Oncología</p>
-    </footer>
-  </main>
-
-  <script src="script.js"></script>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#B80000">
+<title>Información para pacientes | CIO Tandil</title>
+<style>
+:root{--red:#b80000;--yellow:#f4c542;--ink:#292929;--muted:#666;--bg:#f7f7f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+main{max-width:720px;margin:0 auto;padding:24px 18px 40px}
+header{text-align:center;padding:18px 0 22px}header img{width:150px;max-width:45%;height:auto}
+.eyebrow{font-size:.76rem;font-weight:700;letter-spacing:.08em;color:var(--red)}
+h1{font-size:1.8rem;margin:8px 0 10px}p{line-height:1.55;color:var(--muted)}
+ul{list-style:none;padding:0;margin:24px 0;display:grid;gap:12px}
+a{display:flex;align-items:center;justify-content:space-between;padding:18px;background:white;border:1px solid #e5e5e5;border-left:5px solid var(--red);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700}
+a span:last-child{color:var(--red);font-size:1.25rem}
+footer{text-align:center;font-size:.8rem;color:var(--muted);margin-top:28px}
+</style></head><body><main>
+<header><img src="prostata/CIO_TANDIL.png" alt="CIO Tandil"></header>
+<div class="eyebrow">CENTRO ONCOLÓGICO DE LAS SIERRAS</div>
+<h1>Información para pacientes</h1>
+<p>Seleccione la región de tratamiento para consultar las indicaciones correspondientes a cada etapa.</p>
+<ul>
+<li><a href="prostata/"><span>Próstata</span><span>›</span></a></li>\n<li><a href="vejiga/"><span>Vejiga</span><span>›</span></a></li>\n<li><a href="recto/"><span>Recto</span><span>›</span></a></li>\n<li><a href="utero/"><span>Útero</span><span>›</span></a></li>\n<li><a href="esofago/"><span>Esófago</span><span>›</span></a></li>\n<li><a href="estomago/"><span>Estómago</span><span>›</span></a></li>\n<li><a href="mama/"><span>Mama</span><span>›</span></a></li>\n</ul><footer>CIO Tandil · Centros Integrados de Oncología</footer></main></body></html>

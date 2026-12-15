@@ -1,0 +1,17 @@
+PAQUETE WEB CIO - 7 REGIONES
+
+Contenido:
+- index.html: página inicial con enlaces a las siete regiones.
+- Una carpeta por región, cada una con index.html, style.css, script.js y CIO_TANDIL.png.
+
+Regiones: prostata, vejiga, recto, utero, esofago, estomago y mama.
+
+IMPORTANTE:
+- Próstata conserva el contenido aprobado de la versión existente.
+- Mama incorpora el contenido del documento mama.docx recibido.
+- Vejiga, Recto, Útero, Esófago y Estómago tienen las tres etapas creadas, pero muestran un aviso de contenido en preparación. No se copiaron indicaciones clínicas de otras regiones.
+
+Para publicar:
+1. Descomprimir el ZIP.
+2. Subir el contenido de la carpeta cio_web_7_regiones al repositorio informacion-pacientes, conservando la estructura.
+3. Mantener habilitado GitHub Pages desde la rama/carpeta que ya utiliza el sitio.
